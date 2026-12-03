@@ -392,6 +392,14 @@ LOCK TABLES `social_links` WRITE;
 INSERT INTO `social_links` VALUES (1,'Instagram','https://www.instagram.com/rvgracee?dmpr=dWt2aGtqbWl2ZXhz',1,1,'2026-11-05 04:49:17','2026-11-20 08:25:03');
 /*!40000 ALTER TABLE `social_links` ENABLE KEYS */;
 UNLOCK TABLES;
+
+--
+-- Dumping events for database 'db_myfolio'
+--
+
+--
+-- Dumping routines for database 'db_myfolio'
+--
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
 
 /*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
@@ -402,4 +410,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-25 15:07:40
+-- Dump completed on 2026-12-03 10:50:44
